@@ -6,10 +6,14 @@ The API is composed of a set of XQuery functions available in different module f
 
 ### Module `"http://oppidoc.com/oppidum/util"`
 
-oppidum:get-command () 
-: replaces request:get-attribute('oppidum.command') 
+Usage:
+
+    import module namespace oppidum = "http://oppidoc.com/oppidum/util" at "../oppidum/lib/util.xqm";
 
 #### Command accessors
+
+oppidum:get-command () 
+: replaces request:get-attribute('oppidum.command') for portability
 
 oppidum:path-to-ref ()
 : returns a document URI to the reference resource
@@ -36,15 +40,27 @@ oppidum:throw-error( $err-type as xs:string, $err-clue as xs:string? )
 
 ### Module `"http://oppidoc.com/oppidum/epilogue"`
 
+Usage:
+
+    import module namespace epilogue = "http://oppidoc.com/oppidum/epilogue" at "../oppidum/lib/epilogue.xqm";
+
 To be imported from `epilogue.xql`
 
 ### Module `"http://oppidoc.com/oppidum/skin"`
+
+Usage:
+
+    import module namespace skin = "http://oppidoc.com/oppidum/skin" at "../oppidum/lib/skin.xqm";
 
 To be imported from `epilogue.xql`
 
 skin:gen-skin( $pkg as xs:string, $mesh as xs:string?, $skin as xs:string? )
 
 ### Module `"http://oppidoc.com/oppidum/pipeline"`
+
+Usage:
+
+    import module namespace gen = "http://oppidoc.com/oppidum/generator" at "../oppidum/lib/pipeline.xqm";
 
 To be imported from `controller.xql`
 
