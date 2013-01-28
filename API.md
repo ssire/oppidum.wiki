@@ -1,5 +1,7 @@
 Oppidum quick API overview
 
+The API is composed of a set of XQuery functions available in different module files that compose the Oppidum library (inside the `lib` folder). These functions are meant to be called from `controller.xql`, `epilogue.xql` and from your application XQuery scripts that serves as models (first pipeline step in all your page pipelines).
+
 ## Currently defined
 
 ### Module `"http://oppidoc.com/oppidum/util"`
