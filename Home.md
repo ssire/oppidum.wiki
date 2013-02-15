@@ -4,3 +4,8 @@ We will develop Oppidum roadmap here. Some efforts are under way to publish a [d
 
 Meanwhile you can view an [[API summary|API]]
 
+## Notes
+
+How to internationalize an application written with Oppidum ? You can proceed in three different steps: [[internalionalize the user interface|User-Interface-i18n]], internationalize the content (TBW), internationalize the URLs (TBW).
+
+
