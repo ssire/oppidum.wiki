@@ -44,7 +44,7 @@ Here is the `site:localize` function :
        Typeswitch function
        -------------------
        Filters i18n and {name}-i18n attributes to localize content using a dictionary
-       $dict is a dictionary element with an @lang attribute
+       $dict is a translations key-value store of the proper language
        NOTE: that functoin could also rewrite '/static' URLs
        ======================================================================
     :)
