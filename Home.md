@@ -6,6 +6,6 @@ Meanwhile you can view an [[API summary|API]]
 
 ## Notes
 
-How to internationalize an application written with Oppidum ? You can proceed in three different steps: [[internalionalize the user interface|User-Interface-i18n]], internationalize the content (TBW), internationalize the URLs (TBW).
+How to internationalize an application written with Oppidum ? You can proceed in three different steps: [[internalionalize the user interface|User-Interface-i18n]], [[internationalize the content|Content-i18n]], internationalize the URLs (TBW).
 
 
