@@ -12,4 +12,6 @@ Oppidum contains several parts :
 
 How to internationalize an application written with Oppidum ? You can proceed in three different steps: [[internalionalize the user interface|User-Interface-i18n]], [[internationalize the content|Content-i18n]], internationalize the URLs (TBW).
 
+## Gists at you own discretion
 
+* [date manipulation functions](https://gist.github.com/ssire/5195019#file-gistfile1-xquery)
