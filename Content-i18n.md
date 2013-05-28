@@ -1,6 +1,7 @@
 This discussion is about storing and editing content in multiple languages using Oppidum. We suppose the semi-structured document editors are created with XTiger XML document templates using AXEL.
 
 How to optimize content storage when :
+
 * some content is common to any language (ex: an email address, a postal address, etc.)
 * some content is variable accross languages (ex: redactional content)
 
@@ -14,13 +15,33 @@ Three possible approaches for editing :
 
 The second and third approaches minimizes the number of editors / pages to create.
 
+## First approach
+
+Oppidum allows to use a `$lang` variable to define the value of the `collection` and `resource` attributes defining the reference resource associated with a given mapping entry. The variable is substituted with the current language. 
+
+For instance :
+
+    <site db="/db/sites/example"...>
+      <item name="foo" collection="pages/$lang" resource="foobar.xml"...>
+
+defines `/db/sites/example/pages/en/foobar.xml` as the reference resource when the current language is english (`en` language code)
+
+Reciprocally :
+
+    <site db="/db/sites/example"...>
+      <item name="foo" collection="pages" resource="foobar-$lang.xml"...>
+
+defines `/db/sites/example/pages/foobar-en.xml` as the reference resource when the current language is english (`en` language code)
+
+The current language is the language passed to the `gen:process` function call in the `controller.xql` script (see [URL i18n](Url-i18n)).
+
 ## Second approach
 
 The cost of this approach is to write an XTiger XML template compatible with universal and several versions of local content at the same time. To remain usable such a template can use CSS / Javascript to hide / show document parts. 
 
 ## Third approach
 
-_This section is for historical purpose to keep presenting an algorithm we have been using for some time that we ultimately abandoned in favor of the 3rd approach_
+_This section is for historical purpose to keep presenting an algorithm we have been using for some time that we ultimately abandoned in favor of the 1st and/or 2nd approach_
 
 With semi-structured content (XML) you can store content as mixed-languages documents. It's practical to impose a limitation that local content must be stored as leafs (terminal sub-trees).
 
