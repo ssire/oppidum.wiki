@@ -6,22 +6,29 @@ How to optimize content storage when :
 
 That gives two type of content to be edited : _universal content_ (independent of language) and _local content_ (belonging to a language).
 
-Three possible approaches for editing : 
+Three possible approaches for editing :
+
 1. edit universal content apart and each local content apart
-2. edit universal content together with one local content 
-3. edit universal content and all local content at the same time
+2. edit universal content and all local content at the same time
+3. edit universal content together with one local content 
 
 The second and third approaches minimizes the number of editors / pages to create.
 
-With semi-structured content (XML) we recommend to store content as mixed-languages documents. It's practical to impose a limitation that local content must be stored as leafs (terminal sub-trees).
+## Second approach
+
+The cost of this approach is to write an XTiger XML template compatible with universal and several versions of local content at the same time. To remain usable such a template can use CSS / Javascript to hide / show document parts. 
+
+## Third approach
+
+_This section is for historical purpose to keep presenting an algorithm we have been using for some time that we ultimately abandoned in favor of the 3rd approach_
+
+With semi-structured content (XML) you can store content as mixed-languages documents. It's practical to impose a limitation that local content must be stored as leafs (terminal sub-trees).
 
 Then, the 2nd approach requires
 * a read method that filters out local content to extract one language
 * a write method that merges back submitted local content with all the other local contents before replacing the document inside the database
 
-The 3rd approach is more immediate as it is theoritically possible to write an XTiger XML template that can load universal and local content.
-
-We have been using the 2nd approach for some time using the following `copy-union` typeswitch algorithm as a _write_ method. That method takes a `$source` document with universal content and a single local content, and it merges it back with the original mixed-languages document from which it was extracted before beeing edited :
+This can be done using the following `copy-union` typeswitch algorithm as a _write_ method. That method takes a `$source` document with universal content and a single local content, and it merges it back with the original mixed-languages document from which it was extracted before beeing edited :
 
     declare function local:copy-union( $source as element(), $ee as node() ) as element()
     {
