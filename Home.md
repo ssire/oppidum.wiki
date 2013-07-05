@@ -13,7 +13,7 @@ Oppidum contains several parts :
 * How to internationalize an application written with Oppidum ? You can proceed in three different steps: [[internalionalize the user interface|User-Interface-i18n]], [[internationalize the content|Content-i18n]], [[internationalize the URLs|Url-i18n]]
 * Differences in hosting the application code inside [[file system vs. database|File-System-vs-Database]] 
 * [[Tomcat compatibility]]
-* discussion about [[Schema Validation]] and eXist-DB
+* How to use [[Schema Validation]] with eXist-DB
 
 ## Gists at you own discretion
 
