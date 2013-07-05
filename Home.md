@@ -15,6 +15,13 @@ Oppidum contains several parts :
 * [[Tomcat compatibility]]
 * How to use [[Schema Validation]] with eXist-DB
 
+## Extras resources
+
+Some pages we found useful to learn / develop with XQuery
+
+* List of [standard statements](http://en.wikibooks.org/wiki/XQuery/eXist_Crib_sheet) to put inside an XQuery script
+* Upcoming [XQuery 3.0 features](http://docs.basex.org/wiki/XQuery_3.0)
+
 ## Gists at you own discretion
 
 * [date manipulation functions](https://gist.github.com/ssire/5195019#file-gistfile1-xquery)
