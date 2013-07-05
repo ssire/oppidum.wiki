@@ -1,6 +1,6 @@
-Welcome to the oppidum wiki!
+Welcome to the Oppidum wiki!
 
-We will develop Oppidum roadmap here. Some efforts are under way to publish a [documentation](http://ssire.github.com/oppidum/docs/toc.html). For an introduction to Oppidum you can read the [XML London article](http://www.oppidoc.fr/articles/xml-london).
+We will develop Oppidum roadmap here. Some efforts are under way to publish a [documentation](http://ssire.github.com/oppidum/docs/toc.html). For an introduction to Oppidum you can read the [XML London article](http://www.oppidoc.fr/articles/xml-london) and watch the corresponding [slides](http://fr.slideshare.net/stsire/small-data-in-the-large-with-oppidum).
 
 Oppidum contains several parts :
 
