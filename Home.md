@@ -20,8 +20,11 @@ Oppidum contains several parts :
 Some pages we found useful to learn / develop with XQuery / XSLT 
 
 * List of [standard statements](http://en.wikibooks.org/wiki/XQuery/eXist_Crib_sheet) to put inside an XQuery script
-* Upcoming [XQuery 3.0 features](http://docs.basex.org/wiki/XQuery_3.0)
 * [Chapter 17 of the XML Bible, Second Edition : XSL Transformations](http://www2.informatik.hu-berlin.de/~xing/Lib/bible-ch17.html)
+
+On a longer term...
+
+* Upcoming [XQuery 3.0 features](http://docs.basex.org/wiki/XQuery_3.0)
 
 ## Gists at you own discretion
 
