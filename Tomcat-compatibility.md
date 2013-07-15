@@ -2,6 +2,14 @@ Oppidum currently runs with eXist-DB that runs out of the box with a Jetty web a
 
 Let us know if you have some solutions or if the information below is not exact.
 
+### xsl:include with relative paths breaks URLRewriteFilter
+
+For instance an XSLT file containing `<xsl:include href="../../lib/search.xsl"/>` will cause a Tomcat execution error. Note that it is not the case if the URL does not starts with `..`.
+
+As a fix Oppidum installer module supports a `<fix-xsl-import collection="parent collection" file="file name of xsl file with relative xsl:include" base="application collection"/>` which runs a post-installation function that replaces the `<xsl:include>` element by the content of the included XSL file.
+
+Reported on eXist 1.4.1 and 1.4.3
+
 ## XSLT document() function not functional
 
 We raised this [issue](http://exist-open.markmail.org/thread/4t7uynsr2vnf675g) on eXist-DB mailing-list without any answer so far.
