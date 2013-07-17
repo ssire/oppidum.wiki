@@ -19,7 +19,7 @@ and also
 
 ## State of the art with eXist-DB
 
-According to [eXist-DB documentation](https://bitbucket.org/ssire/coaching/wiki/Home) you can do :
+According to [eXist-DB documentation](http://exist-db.org/exist/apps/doc/validation.xml) you can do :
 
 * implicit validation : with proper `conf.xml` and `collection.xconf` configuration documents can be automatically validated when added or updated into the DB (it requires to configure a catalogue file in WEB-INF to correctly match document namespaces with xsd schemas)
     * invalid document are rejected (which triggers an error and breaks the running pipeline)
