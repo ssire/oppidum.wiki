@@ -32,8 +32,11 @@ So for instance, using the jQuery Cookie module by Klaus Hartl, if calling respo
       return res;
     }
 
+## Calling transform:transform(...) function from XQuery
 
+It seems calling the transform function to apply an XSLT transformation that is stored inside the database from an XQuery script stylesheet does not work under Tomcat (tested with eXist 1.4.3).
 
+_To be confirmed_
 
 
 
