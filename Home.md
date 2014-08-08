@@ -14,7 +14,7 @@ Oppidum contains several parts :
 * Differences in hosting the application code inside [[file system vs. database|File-System-vs-Database]] 
 * [[Tomcat compatibility]]
 * How to use [[Schema Validation]] with eXist-DB
-* [[Switching|Switching-to-eXist-2.x]] from eXist-1.4.x to eXist-2.x
+* [[Migration|Migration-to-eXist-2.x]] from eXist-1.4.x to eXist-2.x
 
 ## Extras resources
 
