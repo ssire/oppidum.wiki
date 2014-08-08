@@ -2,6 +2,6 @@ You can have a look at this [Stack overflow question](http://stackoverflow.com/q
 
 Some other differences we found : 
 
-* ''request:get-data()'' now returns a ''document-node()'', which cannot be passed as an ''element()'' in a function call !
-* deprecated function''xdb:collection-exists()'' must be replaced with ''xdb:collection-available()''
+* `request:get-data()` now returns a `document-node()`, which cannot be passed as an `element()` in a function call
+* deprecated function `xdb:collection-exists()` must be replaced by `xdb:collection-available()`
 
