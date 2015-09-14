@@ -10,6 +10,7 @@ Oppidum contains several parts :
 
 ## Notes
 
+* [[eXist-DB installation notes|exist-db-installation-notes]] with suggestions to ease your life 
 * How to internationalize an application written with Oppidum ? You can proceed in three different steps: [[internalionalize the user interface|User-Interface-i18n]], [[internationalize the content|Content-i18n]], [[internationalize the URLs|Url-i18n]]
 * Differences in hosting the application code inside [[file system vs. database|File-System-vs-Database]] 
 * [[Tomcat compatibility]]
@@ -27,6 +28,6 @@ On a longer term...
 
 * Upcoming [XQuery 3.0 features](http://docs.basex.org/wiki/XQuery_3.0)
 
-## Gists at you own discretion
+## Gists at your own discretion
 
 * [date manipulation functions](https://gist.github.com/ssire/5195019#file-gistfile1-xquery)
