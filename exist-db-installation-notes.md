@@ -16,7 +16,7 @@ Get the installer from [eXist-DB releases ](http://sourceforge.net/projects/exis
 
 Get the installer file `eXist-setup-1.4.3-rev17131.jar`
 
-For the headless command line installation :
+For the headless command line installation following the convention above :
 
     sudo java -jar eXist-setup-1.4.3-rev17131.jar 
        -p /usr/local/{application}/lib
