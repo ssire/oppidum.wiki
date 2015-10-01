@@ -18,7 +18,8 @@ Get the installer file `eXist-setup-1.4.3-rev17131.jar`
 
 For the headless command line installation :
 
-    sudo java -jar eXist-setup-1.4.3-rev17131.jar -p /usr/local/{application}/lib
+    sudo java -jar eXist-setup-1.4.3-rev17131.jar 
+       -p /usr/local/{application}/lib
 
 Then do not forget to set file permissions so that you can execute and update files in the eXist-DB installation folder :
 
