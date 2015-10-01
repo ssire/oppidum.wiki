@@ -12,6 +12,40 @@ For each installation you need to configure a different port (configured in _EXI
 
 Get the installer from [eXist-DB releases ](http://sourceforge.net/projects/exist/files/Stable/) or directly from [eXist-db-2.2](https://bintray.com/existdb/releases/exist/2.2/view)
 
+### Installation notes for eXist-1.4.3
+
+Get the installer file `eXist-setup-1.4.3-rev17131.jar`
+
+For the headless command line installation :
+
+    sudo java -jar eXist-setup-1.4.3-rev17131.jar -p /usr/local/{application}/lib
+
+Then do not forget to set file permissions so that you can execute and update files in the eXist-DB installation folder :
+
+    sudo chown -R {user}:{group} /usr/local/{application}
+
+Note that on Max OS X you should be in the _staff_ group by default
+
+From this point you can leave all the default configuration options and directly start the database with :
+
+    cd /usr/local/{application}/lib
+    ./bin/startup.sh &
+
+Then point your browser to [http://localhost:8080/exist](http://localhost:8080/exist)
+
+To stop the database :
+
+    cd /usr/local/{application}/lib
+    ./bin/shutdown.sh -p {admin password}
+
+If you want to change the location of the database and journal files as suggested above, you must edit the `/usr/local/{application}/lib/conf.xml` file and find the _files_ attribute declaration to set it to `files="/usr/local/{application}/data"`. Same for the _journal_dir_ attribute that you must set to `journal-dir="/usr/local/{application}/data"`.
+
+If you want to change the location of the logs file (execution traces) as suggested above, then you should edit the `/usr/local/{application}/lib/log4j.xml` file and replace everywhere `${exist.home}/webapp/WEB-INF/logs` with `/usr/local/{application}/logs` (there are 10 substitutions).
+
+Every time you update `conf.xml`or `log4j.xml' you must stop and start again the database for the configuration changes to take effects.
+
+### Installation notes for eXist-2.2 or superior
+
 Use the headless command line installer (e.g. with _eXist-db-setup-2.2.jar_) :
 
     java -jar /path/to/eXist-db-setup-2.2.jar -console
