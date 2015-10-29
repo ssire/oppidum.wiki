@@ -16,7 +16,7 @@ Oppidum contains several parts :
 * [[Tomcat compatibility]]
 * How to use [[Schema Validation]] with eXist-DB
 * [[Migration|Migration-to-eXist-2.x]] from eXist-1.4.x to eXist-2.x
-* [[Oddities|eXist-DB Oddities]] some oddities you could bump into while developing with eXist-DB
+* some [[Oddities|eXist-DB oddities]] you could bump into while developing with eXist-DB
 
 ## Extras resources
 
