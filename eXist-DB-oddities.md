@@ -11,7 +11,7 @@ In particular there is a surprising side-effect when using the child axis on a s
         <after>{$var}</after>
         )
 
-Returns
+Returns (eXist 1.4.x or eXist 2.2)
 
     <before>
       <c/>
