@@ -9,5 +9,11 @@ Some other differences we found :
 
 Some differences in URL rewriting that seems to be re-entrant when generating a `<forward url="path/to/static/resource">` to a static resource file (i.e. everything not Xquery). As a consequence you must explicitly also handle the "path/to/static/resource" path in your `controller.xql` to generate an `<ignore>` element to statically serve it.
 
+### Some differences of XQuery level of support 
 
+`string-join(for $s in (1, 3, 2, 4) order by $s return ( '1', '2', '3', '4' ), ' - ')`
 
+* eXist-1.4.x returns `1 - 2 - 3 - 4 - 4 - 3 - 2 - 1 - 4 - 3 - 2 - 1 - 1 - 2 - 3 - 4`
+* eXist-2.2 returns `1 - 2 - 3 - 4 - 1 - 2 - 3 - 4 - 1 - 2 - 3 - 4 - 1 - 2 - 3 - 4`
+
+This is discussed in http://markmail.org/message/7xze252vizgwsslz 
