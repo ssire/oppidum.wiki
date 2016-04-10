@@ -6,6 +6,7 @@ Some other differences we found :
 * deprecated function `xdb:collection-exists()` must be replaced by `xdb:collection-available()`
 * function `xdb:exists-user()` must be replaced by `sm:user-exists()` but that later one cannot be called as guest user
 * function `request:parameter-names()` must be replaced by `request:get-parameter-names()`
+* parent collection must have 'x' permission to allow guest to list or read a file inside a collection
 
 Some differences in URL rewriting that seems to be re-entrant when generating a `<forward url="path/to/static/resource">` to a static resource file (i.e. everything not Xquery). As a consequence you must explicitly also handle the "path/to/static/resource" path in your `controller.xql` to generate an `<ignore>` element to statically serve it.
 
