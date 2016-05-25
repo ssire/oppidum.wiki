@@ -68,3 +68,19 @@ And that's it, start and stop eXist-DB with :
     ./bin/shutdown -p {admin password}
 
 Getting use to the command line way of installing and controlling eXist-DB is very convenient if you adopt the same conventions on your production servers, then you minimize the impedance mismatch when you have to switch from your development environment to your production environment.
+
+### Installation to be run by the linux daemon
+
+It uses [Tanuki Java Service Wrapper](http://wrapper.tanukisoftware.com/doc/english/download.jsp) which is embedded inside eXist-DB in `tools/wrapper`.
+
+For using it with eXist-1.4.3 you may need to upgrade the service wrapper to the Community Edition 3.5.24 (available in _download archives_). 
+
+To upgrade the service wrapper proceed with the following steps :
+
+1. TBD
+
+The wrapper is configured both in `tools/wrapper/conf/wrapper.conf` and in `tools/wrapper/bin/exist.sh`
+
+Note that I failed to run eXist-1.4.3 with the service wrapper on a Debian 8 server, I had to upgrade to eXist-2.2 which embeds a newer version of the wrapper.
+
+
