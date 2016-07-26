@@ -73,7 +73,9 @@ Getting use to the command line way of installing and controlling eXist-DB is ve
 
 It uses [Tanuki Java Service Wrapper](http://wrapper.tanukisoftware.com/doc/english/download.jsp) which is embedded inside eXist-DB in `tools/wrapper`.
 
-For using it with eXist-1.4.3 you may need to upgrade the service wrapper to the Community Edition 3.5.24 (available in _download archives_). Note this is an old version in the [ Historic Releases ](http://wrapper.tanukisoftware.com/doc/english/versions.jsp) section. Select the 32 bits or 64 bits version that fits your JVM and your operating system.
+For using it with eXist-1.4.3 you may need to upgrade the service wrapper to the Community Edition 3.5.24. Since this is an old version it is available in the [ Historic Releases ](http://wrapper.tanukisoftware.com/doc/english/versions.jsp) section. 
+
+Select the 32 bits or 64 bits version that fits your JVM and your operating system.
 
 To upgrade the service wrapper proceed with the following steps :
 
