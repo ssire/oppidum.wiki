@@ -84,7 +84,7 @@ To upgrade the service wrapper proceed with the following steps :
 3. copy `wrapper-linux-x86-64-3.5.24/lib/libwrapper.so` to `EXIST_HOME/tools/wrapper/lib`
 4. copy `wrapper-linux-x86-64-3.5.24/lib/wrapper.jar` to `EXIST_HOME/tools/wrapper/lib`
 
-The wrapper is configured both in `tools/wrapper/conf/wrapper.conf` and in `tools/wrapper/bin/exist.sh`. Note that there may be some limitations to the number of version increments you can make for a given eXist-DB version  since the syntax of the _wrapper.conf_ file provided with eXist-DB may also dependent on the service wrapper version.
+The wrapper is configured both in `tools/wrapper/conf/wrapper.conf` and in `tools/wrapper/bin/exist.sh`. Note that there may be some limitations to the number of version increments you can make for a given eXist-DB version  since the syntax of the _wrapper.conf_ file provided with eXist-DB may also be dependent on the service wrapper version.
 
 Note that I failed to run eXist-1.4.3 with the service wrapper on a Debian 8 server, I had to upgrade to eXist-2.2 which embeds a newer version of the wrapper.
 
