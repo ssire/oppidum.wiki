@@ -73,14 +73,16 @@ Getting use to the command line way of installing and controlling eXist-DB is ve
 
 It uses [Tanuki Java Service Wrapper](http://wrapper.tanukisoftware.com/doc/english/download.jsp) which is embedded inside eXist-DB in `tools/wrapper`.
 
-For using it with eXist-1.4.3 you may need to upgrade the service wrapper to the Community Edition 3.5.24 (available in _download archives_). 
+For using it with eXist-1.4.3 you may need to upgrade the service wrapper to the Community Edition 3.5.24 (available in _download archives_). Note this is an old version in the [ Historic Releases ](http://wrapper.tanukisoftware.com/doc/english/versions.jsp) section. Select the 32 bits or 64 bits version that fits your JVM and your operating system.
 
 To upgrade the service wrapper proceed with the following steps :
 
-1. TBD
+1. untar the archive (e.g. _wrapper-linux-x86-64-3.5.24.tar_)
+2. copy `wrapper-linux-x86-64-3.5.24/bin/wrapper` to `EXIST_HOME/tools/wrapper/bin` (this is an executable)
+3. copy `wrapper-linux-x86-64-3.5.24/lib/libwrapper.so` to `EXIST_HOME/tools/wrapper/lib`
+4. copy `wrapper-linux-x86-64-3.5.24/lib/wrapper.jar` to `EXIST_HOME/tools/wrapper/lib`
 
-The wrapper is configured both in `tools/wrapper/conf/wrapper.conf` and in `tools/wrapper/bin/exist.sh`
+The wrapper is configured both in `tools/wrapper/conf/wrapper.conf` and in `tools/wrapper/bin/exist.sh`. Note that there may be some limitations to the number of version increments you can make for a given eXist-DB version  since the syntax of the _wrapper.conf_ file provided with eXist-DB may also dependent on the service wrapper version.
 
 Note that I failed to run eXist-1.4.3 with the service wrapper on a Debian 8 server, I had to upgrade to eXist-2.2 which embeds a newer version of the wrapper.
-
 
