@@ -11,6 +11,7 @@ Oppidum contains several parts :
 ## Notes
 
 * [[eXist-DB installation notes|exist-db-installation-notes]] with suggestions to ease your life 
+* [[eXist-DB exploitation notes|exist-db-exploitation-notes]] with suggestions to ease your life to maintain applications in production 
 * How to internationalize an application written with Oppidum ? You can proceed in three different steps: [[internalionalize the user interface|User-Interface-i18n]], [[internationalize the content|Content-i18n]], [[internationalize the URLs|Url-i18n]]
 * Differences in hosting the application code inside [[file system vs. database|File-System-vs-Database]] 
 * [[Tomcat compatibility]]
