@@ -6,7 +6,7 @@ Install one eXist-DB instance for each application you develop with Oppidum and 
 * `/usr/local/{application}/data` : for database data and journal files (configured in _EXIST_HOME/conf.xml_)
 * `/usr/local/{application}/logs` : for execution traces (configured in _EXIST_HOME/log4j.xml_)
 
-For each installation you need to configure a different port (configured in _EXIST_HOME/tools/jetty/etc/jetty.xml_).
+For each installation you need to configure a different port (configured in _EXIST_HOME/tools/jetty/etc/jetty.xml_ or in _EXIST_HOME/tools/jetty/etc/jetty-http.xml_ since eXist-3).
 
 ## Installation
 
