@@ -33,3 +33,4 @@ On a longer term...
 ## Gists at your own discretion
 
 * [date manipulation functions](https://gist.github.com/ssire/5195019#file-gistfile1-xquery)
+* [CSV to XML conversion](https://gist.github.com/anonymous/82726cc4b43b4347c82019474634b045)
