@@ -89,3 +89,16 @@ Here is the `site:localize` function :
             () (: FIXME: should we care about other stuff like coments ? :)
       }
     };
+
+## Debugging dictionary trick
+
+In your rendering pipeline epilogue comment out the call to site:localize. Return the un-localized raw page content instead, with the embedded loc attributes.
+
+Then style it with the following CSS rules in your main CSS file :
+
+    *[loc]:after {
+      content: " (" attr(loc) ")";
+    }
+    *[loc]:hover {
+      background: yellow!important;
+    }
