@@ -1,4 +1,4 @@
-# Oppidum 3 roadmap
+# Call for features
 
 The goal of this page is to propose evolutions for the next Oppidum major release. Some of the propositions will be discussed in related issues tagged with the [Oppidum 3 milestones](https://github.com/ssire/oppidum/milestone/1).
 
