@@ -1,4 +1,4 @@
-Welcome to the Oppidum wiki!
+# Welcome to the Oppidum wiki!
 
 We will develop Oppidum roadmap here. Some efforts are under way to publish a [documentation](http://ssire.github.com/oppidum/docs/toc.html). For an introduction to Oppidum you can read the [XML London article](http://www.oppidoc.fr/articles/xml-london) and watch the corresponding [slides](http://fr.slideshare.net/stsire/small-data-in-the-large-with-oppidum).
 
@@ -7,6 +7,12 @@ Oppidum contains several parts :
 * a core library that performs request analysis and pipeline generation
 * a few utilities that provide some minimal [[API|API]] available inside a few XQuery modules to interact with the byproducts of the pipeline generator and to support web application design patterns (template driven page generation, CSS/JS skinning, error/message handling, data mapping of resources into the database, application installation, etc.)
 * some XQuery and XSLT pre-defined models, actions or views to be used in applications 
+
+## Versions
+
+* Oppidum 1 : branch [oppidum-1](https://github.com/ssire/oppidum/tree/oppidum-1) to be used with **eXist-1.4.3**, no longer developed (last commit June 2016)
+* Oppidum 2 : branch [master](https://github.com/ssire/oppidum) (current stable release ) and development branch [devel](https://github.com/ssire/oppidum/tree/devel), to be used with **eXist-2.x**, **eXist-3.x**; branch [exist-4](https://github.com/ssire/oppidum/tree/exist-4) to be temporary used with **eXist-4.x**
+* [[Oppidum 3]] : no branch yet, next major released in discussion
 
 ## Notes
 
