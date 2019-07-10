@@ -11,8 +11,9 @@ Oppidum contains several parts :
 ## Versions
 
 * Oppidum 1 : branch [oppidum-1](https://github.com/ssire/oppidum/tree/oppidum-1) to be used with **eXist-1.4.3**, no longer developed (last commit June 2016)
-* Oppidum 2 : branch [master](https://github.com/ssire/oppidum) (current stable release ) and development branch [devel](https://github.com/ssire/oppidum/tree/devel), to be used with **eXist-2.x**, **eXist-3.x**; branch [exist-4](https://github.com/ssire/oppidum/tree/exist-4) to be temporary used with **eXist-4.x**
+* Oppidum 2 : branch [master](https://github.com/ssire/oppidum) (current stable release ) and development branch [devel](https://github.com/ssire/oppidum/tree/devel), to be used with **eXist-2.x**, **eXist-3.x** and **eXist-4.x**
 * [[Oppidum 3]] : no branch yet, next major released in discussion
+* branch [feature/deprecated-removal](https://github.com/ssire/oppidum/tree/feature/deprecated-removal) to be used with [fusiondb](https://fusiondb.com/) (you must also edit scripts/bootstrap.sh and replace `../../../../bin/client.sh` with `../../../../../bin/client.sh` with two more dots)
 
 ## Notes
 
