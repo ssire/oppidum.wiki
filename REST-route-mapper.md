@@ -1,13 +1,14 @@
 The rule of thumb is to manage all the XQuery controller logic in a single call to `restmap:route`
 
-Conventions :
+## Conventions
 
 * restmap:route catches exceptions to interrupt request rendering (e.g. access permission denied)
 * `*` pre-routing function called before calling the mapped target function, useful for access control
 * `$in` map containing decoded database entities for the request
 * `$data` submitted XML document (POST only)
+* restmap executes the pre-routing function, then it picks up the first matching route and executes its anonymous function
 
-Synopsis (for GET / POST operations)
+## Synopsis (for GET / POST operations)
 
     declare function local:access-control( $in ) {
       if (empty($in?some)) 
@@ -33,3 +34,14 @@ The local:access-control function checks the decoded parameters (could be databa
 
 The 'some' and 'other' parameters are available in the 'GET' / 'POST' anonymous function as `$in?some` and `$in?other`. The submitted XML document is available in the 'POST' anonymous function as `$data`.
 
+## Route expressions
+
+* `*` pre-processing function (access control)
+* `GET`, `POST`, `PUT`, `DELETE` specific HTTP method
+* `/some/path` any query string ending in `/some/path` (independently of the HTTP method)
+* `GET /some/path`any query string ending in `/some/path` with the specific HTTP method 
+* `POST<Move>` any POST request with a payload with a `Move` root element
+* `/some/:entity[event]/path` any query string ending with 3 segments, the second one being used to extract a database entity `event`to be stored in `$in?event` (e.g. `/events/123/stats`)
+
+The route expressions categories can be combined to create new ones (e.g. `POST<Article> /some/path`)
+ 
