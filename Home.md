@@ -32,10 +32,11 @@ Some pages we found useful to learn / develop with XQuery / XSLT
 
 * List of [standard statements](http://en.wikibooks.org/wiki/XQuery/eXist_Crib_sheet) to put inside an XQuery script
 * [Chapter 17 of the XML Bible, Second Edition : XSL Transformations](http://www2.informatik.hu-berlin.de/~xing/Lib/bible-ch17.html)
+* [XQuery 3.0 features](http://docs.basex.org/wiki/XQuery_3.0)
 
-On a longer term...
+## Sandbox
 
-* Upcoming [XQuery 3.0 features](http://docs.basex.org/wiki/XQuery_3.0)
+* a modest [[REST route mapper]] proposition to harmonize XQuery controller coding style
 
 ## Gists at your own discretion
 
