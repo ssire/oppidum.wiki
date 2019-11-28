@@ -4,7 +4,7 @@ The rule of thumb is to manage all the XQuery controller logic in a single call 
 
 * restmap:route catches exceptions to interrupt request rendering (e.g. access permission denied)
 * `*` pre-routing function called before calling the mapped target function, useful for access control
-* `$in` map containing decoded database entities for the request
+* `$in` map containing decoded database entities for the request and any other decoded parameter
 * `$data` submitted XML document (POST only)
 * restmap executes the pre-routing function, then it picks up the first matching route and executes its anonymous function
 
@@ -26,7 +26,7 @@ The rule of thumb is to manage all the XQuery controller logic in a single call 
         map {
           '*' : local:access-control(?),
           'GET' : function ($in) { ...manage GET... },
-          'POST' : function ($in, $data) { ... POST... }
+          'POST' : function ($in, $data) { ...POST... }
         }
       )
 
