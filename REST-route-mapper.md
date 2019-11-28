@@ -6,7 +6,6 @@ The rule of thumb is to manage all the XQuery controller logic in a single call 
 * `*` pre-routing function called before calling the mapped target function, useful for access control
 * `$in` map containing decoded database entities for the request and any other decoded parameter
 * `$data` submitted XML document (POST only)
-* restmap executes the pre-routing function, then it picks up the first matching route and executes its anonymous function
 
 ## Synopsis (for GET / POST operations)
 
@@ -36,6 +35,8 @@ The 'some' and 'other' parameters are available in the 'GET' / 'POST' anonymous 
 
 ## Route expressions
 
+restmap executes the pre-routing function, then it picks up the first matching route and executes its anonymous function (so the routes declaration order is significant)
+
 * `*` pre-processing function (access control)
 * `GET`, `POST`, `PUT`, `DELETE` specific HTTP method
 * `/some/path` any query string ending in `/some/path` (independently of the HTTP method)
@@ -45,3 +46,4 @@ The 'some' and 'other' parameters are available in the 'GET' / 'POST' anonymous 
 
 The route expressions categories can be combined to create new ones (e.g. `POST<Article> /some/path`)
  
+nb: we could add a route for post-treatment (e.g. to change response MIME Type, encoding, filter output, etc.) 
