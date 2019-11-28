@@ -42,7 +42,7 @@ restmap executes the pre-routing function, then it picks up the first matching r
 * `/some/path` any query string ending in `/some/path` (independently of the HTTP method)
 * `GET /some/path`any query string ending in `/some/path` with the specific HTTP method 
 * `POST<Move>` any POST request with a payload with a `Move` root element
-* `/some/:entity[event]/path` any query string ending with 3 segments, the second one being used to extract a database entity `event`to be stored in `$in?event` (e.g. `/events/123/stats`)
+* `/some/:entity_id[event]/path` any query string ending with 3 segments, the second one being used to extract a database entity `event`to be stored in `$in?event` (e.g. `/events/123/stats`)
 
 The route expressions categories can be combined to create new ones (e.g. `POST<Article> /some/path`)
  
