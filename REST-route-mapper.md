@@ -37,13 +37,32 @@ The 'some' and 'other' parameters are available in the 'GET' / 'POST' anonymous 
 
 restmap executes the pre-routing function, then it picks up the first matching route and executes its anonymous function (so the routes declaration order is significant)
 
-* `*` pre-processing function (access control)
+* `*` pre-processing function (e.g. access control), throws exception to interrupt handling
 * `GET`, `POST`, `PUT`, `DELETE` specific HTTP method
 * `/some/path` any query string ending in `/some/path` (independently of the HTTP method)
 * `GET /some/path`any query string ending in `/some/path` with the specific HTTP method 
 * `POST<Move>` any POST request with a payload with a `Move` root element
 * `/some/:entity_id[event]/path` any query string ending with 3 segments, the second one being used to extract a database entity `event`to be stored in `$in?event` (e.g. `/events/123/stats`)
+* `$` post-processing function (e.g. templating) that gets a second $out parameter with the output of the selected request handling function
 
 The route expressions categories can be combined to create new ones (e.g. `POST<Article> /some/path`)
  
 nb: we could add a route for post-treatment (e.g. to change response MIME Type, encoding, filter output, etc.) 
+
+## Variant
+
+A more [Express](https://expressjs.com/fr/)) like syntax could also be implemented with one method per HTTP verb :
+
+    $in =>
+    restmap:get(
+      map { ... }
+      ),
+    $in =>
+    restmap:post(
+      map { ... }
+      )
+
+
+  
+
+
