@@ -51,7 +51,7 @@ nb: we could add a route for post-treatment (e.g. to change response MIME Type, 
 
 ## Variant
 
-A more [Express](https://expressjs.com/fr/)) like syntax could also be implemented with one method per HTTP verb :
+An [Express](https://expressjs.com/fr/) like syntax is also available to implement each HTTP verb through a single method :
 
     $in =>
     restmap:get(
