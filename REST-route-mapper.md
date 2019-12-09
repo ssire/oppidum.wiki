@@ -49,7 +49,9 @@ The route expressions categories can be combined to create new ones (e.g. `POST<
  
 nb: we could add a route for post-treatment (e.g. to change response MIME Type, encoding, filter output, etc.) 
 
-## Variant
+## Variants
+
+### Express style
 
 An [Express](https://expressjs.com/fr/) like syntax is also available to implement each HTTP verb through a single method :
 
@@ -62,7 +64,37 @@ An [Express](https://expressjs.com/fr/) like syntax is also available to impleme
       map { ... }
       )
 
+### Introducing an oppidum's request helper
 
-  
+Version 1 : using a tokenized 'path' key for indexical access to path segments
 
+    let $req := oppidum:get-request()
+    let $in := map {
+      (: decodes /form/:event-no/...  :)
+      'event-def' : database:get-entity($req, 'event', $req?path[2]),
+      'event-stats' : database:get-facet($req, 'stats', $req?path[2])
+    }
+    return
+      $in => 
+      restmap:get( 
+        map {
+         '*' : local:check-access(?),
+         '/form/*/stats/persons/age'         : local:get-age-stats(?),
+         '/form/*/stats/persons/nationality' : local:get-nationality-stats(?),
+         '$' : function ($in, $out) { <SearchResult>{ $out }</SearchResult> }     
+         }
+        )
 
+Version 2 : using explicit keys for access to path segments  
+
+    let $req := oppidum:get-request('/form/:event-no/...')
+    let $in := map {
+      'event-def' : database:get-entity($req, 'event', $req?event-no),
+      'event-stats' : database:get-facet($req, 'stats', $req?event-no)
+    }
+    return
+      $in => 
+      restmap:get( 
+        map {
+         ...same as Variant 1...
+        )
