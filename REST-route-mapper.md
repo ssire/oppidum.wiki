@@ -70,7 +70,7 @@ Version 1 : using a tokenized 'path' key for indexical access to path segments
 
     let $req := oppidum:get-request()
     let $in := map {
-      (: decodes /form/:event-no/...  :)
+      (: decodes /form/:event-no/..  :)
       'event-def' : database:get-entity($req, 'event', $req?path[2]),
       'event-stats' : database:get-facet($req, 'stats', $req?path[2])
     }
@@ -87,7 +87,7 @@ Version 1 : using a tokenized 'path' key for indexical access to path segments
 
 Version 2 : using explicit keys for access to path segments  
 
-    let $req := oppidum:get-request('/form/:event-no/...')
+    let $req := oppidum:get-request('/form/:event-no/..')
     let $in := map {
       'event-def' : database:get-entity($req, 'event', $req?event-no),
       'event-stats' : database:get-facet($req, 'stats', $req?event-no)
